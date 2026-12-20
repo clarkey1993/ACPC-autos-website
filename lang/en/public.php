@@ -31,6 +31,7 @@ return [
         'information_nav_aria' => 'Information and policies',
     ],
     'forms' => [
+        'turnstile_retry' => 'We couldn’t verify your submission. Please try again, or contact us directly using the details on this page.',
         'name' => 'Name',
         'email' => 'Email',
         'phone' => 'Phone',
@@ -297,6 +298,7 @@ return [
             'hero_title' => 'Privacy Policy',
             'hero_lead' => 'This policy describes how we handle personal information in connection with our dealership website and customer enquiries. It is intended to be clear and practical.',
             'sections' => [
+                ['heading' => 'Cloudflare Turnstile', 'body' => 'When human verification is enabled, Cloudflare Turnstile processes browser and device signals to help prevent automated form submissions. We do not send your enquiry text to Turnstile.', 'turnstile_only' => true],
                 [
                     'heading' => 'Who we are',
                     'body' => 'ACPC Autos operates this website and related sales activities. For privacy questions, use the contact details shown on our Contact page.',
@@ -343,6 +345,7 @@ return [
             'hero_title' => 'Terms & Conditions',
             'hero_lead' => 'These terms govern use of our website and set out important points relating to vehicle sales. They are written to be readable; please read them carefully.',
             'sections' => [
+                ['heading' => 'Unsolicited sales and marketing', 'body' => 'Our contact and vehicle enquiry forms are for customer enquiries. Please do not use them, or the contact details on this site, to offer unsolicited products or services.'],
                 [
                     'heading' => 'Website use',
                     'body' => 'You agree not to misuse the website, attempt unauthorised access, or use automated systems in a way that could harm availability or security. We may suspend access where necessary to protect our systems.',

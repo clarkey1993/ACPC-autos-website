@@ -13,6 +13,7 @@
     </section>
 
     @foreach ($doc['sections'] as $block)
+        @continue(! empty($block['turnstile_only']) && ! config('turnstile.enabled'))
         @if (! empty($block['question']))
             <section class="about-panel brand-card rounded-4 p-4 p-md-4 mb-3 mb-md-4">
                 <dl class="mb-0">
