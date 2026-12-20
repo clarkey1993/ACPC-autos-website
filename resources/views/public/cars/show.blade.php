@@ -797,6 +797,7 @@
                 </div>
             </div>
 
+            @include('public.partials.turnstile', ['action' => 'vehicle_enquiry'])
             <button type="submit" class="btn btn-brand-primary mt-3">{{ __('public.forms.send_enquiry') }}</button>
         </form>
     </section>

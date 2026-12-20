@@ -136,6 +136,7 @@
                             <textarea name="message" id="message" rows="5" class="form-control" required>{{ old('message') }}</textarea>
                         </div>
                     </div>
+                    @include('public.partials.turnstile', ['action' => 'contact'])
                     <button type="submit" class="btn btn-brand-primary mt-3">{{ __('public.forms.send_message') }}</button>
                 </form>
             </div>

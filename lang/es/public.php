@@ -31,6 +31,7 @@ return [
         'information_nav_aria' => 'Informacion y politicas',
     ],
     'forms' => [
+        'turnstile_retry' => 'No hemos podido verificar el envío. Inténtalo de nuevo o contacta con nosotros directamente mediante los datos de esta página.',
         'name' => 'Nombre',
         'email' => 'Correo electronico',
         'phone' => 'Telefono',
@@ -297,6 +298,7 @@ return [
             'hero_title' => 'Politica de privacidad',
             'hero_lead' => 'Esta politica describe como tratamos la informacion personal relacionada con nuestra web y consultas de clientes. Buscamos claridad y practicidad.',
             'sections' => [
+                ['heading' => 'Cloudflare Turnstile', 'body' => 'Si la verificación está activada, Cloudflare Turnstile procesa señales del navegador y del dispositivo para reducir los envíos automatizados. No enviamos el texto de tu consulta a Turnstile.', 'turnstile_only' => true],
                 [
                     'heading' => 'Quienes somos',
                     'body' => 'ACPC Autos opera esta web y la actividad comercial asociada. Para consultas de privacidad, usa los datos de la pagina de Contacto.',
@@ -343,6 +345,7 @@ return [
             'hero_title' => 'Terminos y condiciones',
             'hero_lead' => 'Estos terminos regulan el uso de la web y puntos importantes sobre la venta de vehiculos. Te recomendamos leerlos con atencion.',
             'sections' => [
+                ['heading' => 'Ofertas comerciales no solicitadas', 'body' => 'Nuestros formularios de contacto y consultas sobre vehículos son para clientes. No utilices estos formularios ni los datos de contacto de esta web para ofrecer productos o servicios no solicitados.'],
                 [
                     'heading' => 'Uso de la web',
                     'body' => 'Te comprometes a no hacer un uso indebido de la web, no intentar accesos no autorizados ni usar sistemas automatizados que perjudiquen la disponibilidad o seguridad. Podemos suspender el acceso si es necesario para proteger nuestros sistemas.',
