@@ -5,7 +5,7 @@
             data-action="{{ $action }}"
             data-size="compact"
             data-language="{{ app()->getLocale() }}"
-            data-appearance="interaction-only"></div>
+            data-appearance="always"></div>
         @once
             <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
         @endonce
