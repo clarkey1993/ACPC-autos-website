@@ -44,6 +44,7 @@ class PublicTurnstileTest extends TestCase
             $this->get($page)->assertOk()
                 ->assertSee('data-action="'.$action.'"', false)
                 ->assertSee('data-size="compact"', false)
+                ->assertSee('data-appearance="always"', false)
                 ->assertDontSee('private-fixture')
                 ->assertDontSee('Unsolicited sales and marketing');
 
